@@ -40,9 +40,7 @@ export const Login: React.FC = () => {
       </div>
 
       <motion.div 
-        initial={{ opacity: 0, scale: 0.9, y: 20 }}
-        animate={{ opacity: 1, scale: 1, y: 0 }}
-        transition={{ duration: 0.8, ease: "easeOut" }}
+        initial={{ opacity: 1, y: 0 }}
         className="w-full max-w-md z-10"
       >
         <div className="glass-card p-10 sm:p-12 space-y-10 relative overflow-hidden shadow-2xl border-white/60">

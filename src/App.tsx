@@ -59,7 +59,7 @@ export default function App() {
   if (!user) {
     return (
       <div className={cn(
-        "min-h-screen transition-all duration-1000 flex justify-center selection:bg-primary/20",
+        "min-h-screen flex justify-center selection:bg-primary/20",
         theme === 'light' 
           ? "bg-[radial-gradient(circle_at_top_right,_#fff5f9_0%,_#ffe4ee_50%,_#fff0f6_100%)]" 
           : "bg-[#0d0106]"
